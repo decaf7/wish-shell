@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 451" width="820" height="451" role="img" aria-label="A session in wish: an alias, a wildcard, a pipe, a redirection and three commands at once">
+<style>text{font:16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre}.w{fill:#7ee2a8}.d{fill:#8db4ff}.c{fill:#f3efe6}.o{fill:#a9a59b}.k{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.k{animation:none}}</style>
+<rect width="820" height="451" rx="14" fill="#17181c"/><rect width="820" height="46" rx="14" fill="#22242a"/><rect y="30" width="820" height="16" fill="#22242a"/>
+<circle cx="26" cy="23" r="6.5" fill="#ff6159"/><circle cx="48" cy="23" r="6.5" fill="#ffbd2e"/><circle cx="70" cy="23" r="6.5" fill="#28c941"/>
+<text x="410.0" y="28" text-anchor="middle" class="o" style="font-size:14px">wish</text>
+<text x="34" y="86" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">path /bin /usr/bin</tspan></text>
+<text x="34" y="113" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">alias ll ls -1</tspan></text>
+<text x="34" y="140" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">ll *.txt</tspan></text>
+<text x="34" y="167" class="o" xml:space="preserve">notes.txt</text>
+<text x="34" y="194" class="o" xml:space="preserve">todo.txt</text>
+<text x="34" y="221" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">ls | wc -l</tspan></text>
+<text x="34" y="248" class="o" xml:space="preserve">       3</text>
+<text x="34" y="275" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">echo hello &gt; hi.txt</tspan></text>
+<text x="34" y="302" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">cat hi.txt</tspan></text>
+<text x="34" y="329" class="o" xml:space="preserve">hello</text>
+<text x="34" y="356" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c">sleep 1 &amp; sleep 1 &amp; echo both at once</tspan></text>
+<text x="34" y="383" class="o" xml:space="preserve">both at once</text>
+<text x="34" y="410" xml:space="preserve"><tspan class="w">wish</tspan><tspan class="o">:</tspan><tspan class="d">~/demo</tspan><tspan class="o">&gt; </tspan><tspan class="c"></tspan></text>
+<rect class="k" x="159" y="396" width="9" height="18" fill="#f3efe6"/>
+</svg>
